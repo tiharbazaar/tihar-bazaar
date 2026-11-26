@@ -378,11 +378,12 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
    background, no decorative orbs, whole slide links to products. */
 .promo-slide.img-slide{display:block!important;background:#0e5c42!important;padding:0}
 .promo-slide.img-slide::before,.promo-slide.img-slide::after{display:none!important}
-.promo-slide.img-slide img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;border-radius:21px;background:#0e5c42}
-/* Image slides are 16:9 but the carousel box is much wider, so "cover" cut
-   the top and bottom off the banner. "contain" shows the whole banner, and
-   the taller box below gives it room to breathe on wide screens. */
+.promo-slide.img-slide img{width:100%;height:100%;object-fit:cover;object-position:center;display:block;border-radius:21px;background:#0e5c42}
+/* Wide banners are 7:1, same shape as the carousel box, so "cover" fills the
+   full width with no side gaps and no cropping on desktop. On a phone the box
+   is narrow, so "contain" shows the whole banner instead of cutting its sides. */
 .banner-carousel:has(.promo-slide.img-slide.active){min-height:250px}
+@media(max-width:760px){.promo-slide.img-slide img{object-fit:contain}}
 .promo-slide.img-slide a.banner-img-link{display:block!important;position:absolute;inset:0;z-index:2;background:transparent!important;padding:0!important;border-radius:21px}
 /* Header fix: whole header one single green (#0e5c42) — no separate utilbar
    shade, no gradient fading to brown on the right, no moving shine band. */
