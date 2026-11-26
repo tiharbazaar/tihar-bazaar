@@ -382,7 +382,7 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
 /* Image slides are 16:9 but the carousel box is much wider, so "cover" cut
    the top and bottom off the banner. "contain" shows the whole banner, and
    the taller box below gives it room to breathe on wide screens. */
-.banner-carousel:has(.promo-slide.img-slide.active){min-height:clamp(290px,36vw,480px)}
+.banner-carousel:has(.promo-slide.img-slide.active){min-height:250px}
 .promo-slide.img-slide a.banner-img-link{display:block!important;position:absolute;inset:0;z-index:2;background:transparent!important;padding:0!important;border-radius:21px}
 /* Header fix: whole header one single green (#0e5c42) — no separate utilbar
    shade, no gradient fading to brown on the right, no moving shine band. */
@@ -510,12 +510,42 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
         <div class="hero-copy"><h1>Straightforward Pricing</h1><p>Only 10% margin on listed NPR prices. Shipping separate.</p><a href="#products" data-filter="सभी">View products</a></div>
         <div class="hero-art" aria-hidden="true"><div class="value-mark">+10%</div></div>
       </article>
+      <article class="promo-slide img-slide" data-slide="3" aria-hidden="true">
+        <img src="assets/banner-winter.webp" alt="Winter Warmth Sale — cozy essentials for cold days" loading="lazy">
+        <a class="banner-img-link" href="#products" aria-label="Winter Warmth Sale — shop now"></a>
+      </article>
+      <article class="promo-slide img-slide" data-slide="4" aria-hidden="true">
+        <img src="assets/banner-electronics.webp" alt="Smart Electronics — phones, chargers and gadgets at honest prices" loading="lazy">
+        <a class="banner-img-link" href="#products" aria-label="Smart Electronics — shop now"></a>
+      </article>
+      <article class="promo-slide img-slide" data-slide="5" aria-hidden="true">
+        <img src="assets/banner-festive.webp" alt="Everything for Every Festival — decor, traditional wear and pooja essentials" loading="lazy">
+        <a class="banner-img-link" href="#products" aria-label="Everything for Every Festival — shop now"></a>
+      </article>
+      <article class="promo-slide img-slide" data-slide="6" aria-hidden="true">
+        <img src="assets/banner-accessories.webp" alt="Mobile Accessories — cables, cases, earbuds and chargers" loading="lazy">
+        <a class="banner-img-link" href="#products" aria-label="Mobile Accessories — shop now"></a>
+      </article>
+      <article class="promo-slide img-slide" data-slide="7" aria-hidden="true">
+        <img src="assets/banner-home.webp" alt="Home Essentials — kitchen and home needs for every family" loading="lazy">
+        <a class="banner-img-link" href="#products" aria-label="Home Essentials — shop now"></a>
+      </article>
+      <article class="promo-slide img-slide" data-slide="8" aria-hidden="true">
+        <img src="assets/banner-deals.webp" alt="Best Deals — honest prices, cash on delivery, no advance" loading="lazy">
+        <a class="banner-img-link" href="#products" aria-label="Best Deals — shop now"></a>
+      </article>
       <button class="carousel-control prev" id="bannerPrev" type="button" aria-label="Previous offer">‹</button>
       <button class="carousel-control next" id="bannerNext" type="button" aria-label="Next offer">›</button>
       <div class="carousel-dots" id="carouselDots" aria-label="Choose offer">
         <button class="carousel-dot active" type="button" data-slide-to="0" aria-label="Offer 1" aria-current="true"></button>
         <button class="carousel-dot" type="button" data-slide-to="1" aria-label="Offer 2"></button>
         <button class="carousel-dot" type="button" data-slide-to="2" aria-label="Offer 3"></button>
+        <button class="carousel-dot" type="button" data-slide-to="3" aria-label="Offer 4 — Winter Warmth Sale"></button>
+        <button class="carousel-dot" type="button" data-slide-to="4" aria-label="Offer 5 — Smart Electronics"></button>
+        <button class="carousel-dot" type="button" data-slide-to="5" aria-label="Offer 6 — Everything for Every Festival"></button>
+        <button class="carousel-dot" type="button" data-slide-to="6" aria-label="Offer 7 — Mobile Accessories"></button>
+        <button class="carousel-dot" type="button" data-slide-to="7" aria-label="Offer 8 — Home Essentials"></button>
+        <button class="carousel-dot" type="button" data-slide-to="8" aria-label="Offer 9 — Best Deals"></button>
       </div>
     </section>
 
