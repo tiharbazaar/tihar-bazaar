@@ -374,6 +374,11 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
    v4 made .promo-slide position:relative, so the 2 hidden slides still took up
    height and their empty space showed as the big orange area below the banner. */
 .promo-slide{position:absolute!important;inset:0!important;overflow:hidden}
+/* Header fix: whole header one single green (#0e5c42) — no separate utilbar
+   shade, no gradient fading to brown on the right, no moving shine band. */
+.utilbar{background:#0e5c42!important}
+.topbar,.daraz-row{background:#0e5c42!important}
+.topbar::after{display:none!important}
 </style>
 </head>
 <body class="">
