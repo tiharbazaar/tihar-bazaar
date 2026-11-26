@@ -376,9 +376,13 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
 .promo-slide{position:absolute!important;inset:0!important;overflow:hidden}
 /* Image slides (new generated banners): full-bleed image, no gradient
    background, no decorative orbs, whole slide links to products. */
-.promo-slide.img-slide{display:block!important;background:none!important;padding:0}
+.promo-slide.img-slide{display:block!important;background:#0e5c42!important;padding:0}
 .promo-slide.img-slide::before,.promo-slide.img-slide::after{display:none!important}
-.promo-slide.img-slide img{width:100%;height:100%;object-fit:cover;display:block;border-radius:21px}
+.promo-slide.img-slide img{width:100%;height:100%;object-fit:contain;object-position:center;display:block;border-radius:21px;background:#0e5c42}
+/* Image slides are 16:9 but the carousel box is much wider, so "cover" cut
+   the top and bottom off the banner. "contain" shows the whole banner, and
+   the taller box below gives it room to breathe on wide screens. */
+.banner-carousel:has(.promo-slide.img-slide.active){min-height:clamp(290px,36vw,480px)}
 .promo-slide.img-slide a.banner-img-link{display:block!important;position:absolute;inset:0;z-index:2;background:transparent!important;padding:0!important;border-radius:21px}
 /* Header fix: whole header one single green (#0e5c42) — no separate utilbar
    shade, no gradient fading to brown on the right, no moving shine band. */
