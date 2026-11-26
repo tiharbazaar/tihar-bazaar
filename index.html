@@ -368,6 +368,13 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
   .grid{grid-template-columns:repeat(3,1fr)!important}
 }
 </style>
+
+<style id="bannerFix">
+/* Banner fix: slides must stack on top of each other, not one below another.
+   v4 made .promo-slide position:relative, so the 2 hidden slides still took up
+   height and their empty space showed as the big orange area below the banner. */
+.promo-slide{position:absolute!important;inset:0!important;overflow:hidden}
+</style>
 </head>
 <body class="">
   <section class="auth-gate" id="authGate" aria-label="लॉग इन या साइन अप" aria-hidden="true">
