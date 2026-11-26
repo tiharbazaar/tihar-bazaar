@@ -379,6 +379,18 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
 .utilbar{background:#0e5c42!important}
 .topbar,.daraz-row{background:#0e5c42!important}
 .topbar::after{display:none!important}
+/* Logo + name in the top corner: brand moved into the utilbar (first child),
+   links stay right; toprow grid reflowed without the brand column. */
+.utilbar{justify-content:space-between!important}
+.utilbar .brand{font-size:15px!important}
+.utilbar .brand img{height:26px!important;width:26px!important;margin-right:6px!important}
+.utilbar .brand-name{font-size:16px!important}
+.toprow{grid-template-columns:minmax(180px,1fr) auto auto!important}
+@media(max-width:760px){
+  .toprow{grid-template-columns:1fr auto auto!important}
+  .orders-icon-btn{grid-column:2!important}
+  .cart-button{grid-column:3!important}
+}
 </style>
 </head>
 <body class="">
@@ -455,6 +467,7 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
   </section>
   <header class="topbar" id="top">
     <div class="utilbar">
+      <a class="brand" href="#top" aria-label="Tihar Bazaar home"><img src="assets/tihar-bazaar-logo.jpg" alt="Tihar Bazaar" style="height:44px;width:44px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:10px"><span class="brand-name">Tihar Bazaar</span></a>
       <a href="#products">Save More on App</a>
       <a href="#" id="utilSeller">Become a Seller</a>
       <a href="#" id="utilHelp">Help &amp; Support</a>
@@ -462,7 +475,6 @@ body{background:radial-gradient(900px 300px at 15% -40px,rgba(255,122,26,.16),tr
       <button class="util-link" id="accountSignup" type="button">Sign Up</button>
     </div>
     <div class="toprow daraz-row">
-      <a class="brand" href="#top" aria-label="Tihar Bazaar home"><img src="assets/tihar-bazaar-logo.jpg" alt="Tihar Bazaar" style="height:44px;width:44px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:10px"><span class="brand-name">Tihar Bazaar</span></a>
       <div class="search daraz-search">
         <input id="search" type="search" aria-label="Search products" placeholder="Search in Tihar Bazaar" autocomplete="off" />
         <button class="search-go" id="searchGo" type="button" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="#0e5c42" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="#0e5c42" stroke-width="2" stroke-linecap="round"/></svg></button>
